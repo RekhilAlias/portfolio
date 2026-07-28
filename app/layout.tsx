@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit, Cinzel, Playfair_Display } from "next/font/google";
+// @ts-ignore
 import "./globals.css";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import { ThemeProvider } from "@/components/ui/theme-provider";
@@ -24,9 +25,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Creative Portfolio | Full Stack Developer",
+  title: "Rekhil Alias Paulose | Full-Stack Developer",
   description:
-    "A liquid-smooth, animated gaming-style portfolio showcasing web development and UI/UX design projects.",
+    "Full-Stack Developer Rekhil Alias Paulose builds fast, scalable web apps with React, Next.js & Node.js. Open for freelance & consulting.",
 };
 
 export default function RootLayout({

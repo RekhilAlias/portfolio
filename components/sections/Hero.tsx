@@ -3,8 +3,22 @@
 import { motion } from "framer-motion";
 import { ArcaneButton } from "../ui/ArcaneUI";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 export default function Hero() {
+  const [isCvModalOpen, setIsCvModalOpen] = useState(false);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsCvModalOpen(false);
+    };
+    if (isCvModalOpen) window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isCvModalOpen]);
+
+  const openCvModal = () => setIsCvModalOpen(true);
+  const closeCvModal = () => setIsCvModalOpen(false);
+
   return (
     <section
       id="home"
@@ -71,13 +85,62 @@ export default function Hero() {
               <ArcaneButton href="#projects" variant="primary">
                 Play
               </ArcaneButton>
-              <ArcaneButton href="#contact" variant="secondary">
-                Contact Me
+              <ArcaneButton onClick={openCvModal} variant="secondary" type="button">
+                View CV
               </ArcaneButton>
             </div>
           </div>
         </motion.div>
       </div>
+
+      {isCvModalOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm px-3 py-4 sm:px-6 sm:py-8"
+          onClick={closeCvModal}
+        >
+          <div
+            className="relative w-full max-w-[calc(100vw-1rem)] sm:max-w-[90vw] md:max-w-5xl max-h-[calc(100vh-2rem)] overflow-hidden rounded-3xl border-4 border-white bg-white/95 p-3 sm:p-4 shadow-[8px_8px_0px_0px_hsl(var(--shadow-color))]"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="flex flex-col sm:flex-row justify-between items-start gap-2 mb-3">
+              <h3 className="text-xl md:text-3xl font-black text-primary">
+                
+              </h3>
+              <button
+                onClick={closeCvModal}
+                className="rounded-full bg-secondary text-secondary-foreground px-3 py-1 text-sm font-bold border-2 border-white hover:bg-secondary/90"
+                aria-label="Close CV modal"
+              >
+                Close
+              </button>
+            </div>
+
+            <iframe
+              src="/rekhilcv.pdf"
+              title="Curriculum Vitae"
+              className="h-[60vh] sm:h-[70vh] md:h-[80vh] w-full rounded-xl border-2 border-primary overflow-auto"
+            />
+
+            <div className="mt-3 flex flex-wrap justify-end gap-2">
+              <a
+                href="/rekhilcv.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-full bg-primary text-primary-foreground px-4 py-2 text-sm font-black uppercase tracking-wider border-2 border-white transition hover:bg-primary/90"
+              >
+                Open in New Tab
+              </a>
+              <a
+                href="/rekhilcv.pdf"
+                download
+                className="rounded-full bg-secondary text-secondary-foreground px-4 py-2 text-sm font-black uppercase tracking-wider border-2 border-white transition hover:bg-secondary/90"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
 
       <div className="absolute bottom-10 z-30 animate-bounce pointer-events-none">
         <div className="bg-white px-6 py-2 rounded-full font-bold text-black border-2 border-white shadow-[0_4px_10px_rgba(0,0,0,0.1)]">

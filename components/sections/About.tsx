@@ -9,12 +9,12 @@ const skills = [
   {
     name: "Frontend",
     icon: <Globe className="text-black" />,
-    desc: "Html, Css, Scss, Tailwind, Javascript, TypeScript, React.js, Redux,  Next.js",
+    desc: "Html, Css, Scss, Tailwind, Bootstrap, Javascript, TypeScript, React.js, Redux,  Next.js",
   },
   {
     name: "UI/UX",
     icon: <Palette className="text-black" />,
-    desc: "Figma, Framer Motion",
+    desc: "Figma, Framer Motion, Responsive Design, GSAP",
   },
   {
     name: "Performance",
@@ -24,7 +24,7 @@ const skills = [
   {
     name: "Backend",
     icon: <Code className="text-black" />,
-    desc: "Node.js, Express.js, MongoDB, Socket.io, Apis",
+    desc: "Node.js, Express.js, MongoDB, Mongoose, REST APIs, JWT, Socket.io",
   },
 ];
 
@@ -58,14 +58,20 @@ export default function About() {
                 />
               </motion.div>
             </div>
-            <p className="text-black text-xl font-medium leading-relaxed mb-6">
-              Frontend / UI Engineer with 4+ years of experience building
-              high-performance web applications for Dubai and UAE-based
-              businesses. Specialized in React, Next.js, and modern frontend
-              architecture, with a strong focus on clean UI, responsiveness, and
-              performance. Experienced in delivering production-ready solutions
-              under tight timelines, with working knowledge of Node.js and
-              MongoDB for backend integration.
+            <p className="text-black text-xl font-medium leading-relaxed mb-3">
+              <span className="font-bold">
+                Rekhil Alias Paulose | Full-Stack Developer
+              </span>
+            </p>
+            <p className="text-black text-xl font-medium leading-relaxed mb-3">
+              5+ years of experience building high-performance web applications
+              for businesses across India and the UAE. Skilled across the entire
+              stack — from crafting clean, responsive, and performant UIs with
+              React and Next.js, to building and integrating robust backend
+              services with Node.js, Express, and MongoDB. Comfortable owning a
+              project end-to-end, from database design to deployment, and
+              consistently delivers production-ready solutions under tight
+              timelines.
             </p>
             <p className="text-neutral-600 text-lg leading-relaxed mb-8 font-mono">
               {
@@ -76,9 +82,7 @@ export default function About() {
               <h3 className="text-xl font-bold text-black mb-2 uppercase">
                 Location:
               </h3>
-              <p className="text-black font-bold">
-                Dubai, United Arab Emirates
-              </p>
+              <p className="text-black font-bold">India, Kerala, Kochi</p>
             </div>
           </div>
 

@@ -129,34 +129,42 @@ export const projects: Project[] = [
   },
 
    {
-    slug: "moccae-expo-2025",
-    title: "Emirates Agriculture Expo 2025",
-    desc: "I am honored to be part of MOCCAE's The Emirates Agriculture Conference and Exhibition 2025, where I developed interactive touch experience screens for Zones 1 and 2",
+    slug: "royaltechnologysolutions",
+    title: "Royal Technology Solutions Website & Admin Dashboard",
+    desc: "I developed a comprehensive web presence for Royal Technology Solutions, including a public-facing website and an internal admin dashboard. The project focused on creating a seamless user experience while showcasing the company's services and portfolio.",
     source:
-      "https://www.linkedin.com/posts/rekhilaliaspaulose_ortmoragency-deliveringdigitalhappiness-moccae-activity-7342581693129609217-yoxW?utm_source=share&utm_medium=member_desktop&rcm=ACoAADFusJgBWpuRdWF0Zp7XtyULoQDalmNNON4",
-    tech: ["React.js", "Scss", "Resolume Arena", "UX/UI Design"],
+      "https://ar.rts.ae",
+    tech: ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "SCSS","Cloudways"],
     theme: {
       primary: "160 80% 40%", // Mint Green
       secondary: "140 70% 80%", // Light Mint
       background: "150 50% 98%", // Mint White
       shadow: "160 80% 30%",
     },
-    videolink:
-      "https://drive.google.com/file/d/1JqVae644kcLXg9HOtKcAQkjqJM4kw5FR/view?usp=sharing",
-    details: `<p>Developed for MOCCAE’s Emirates Agriculture Conference and Exhibition 2025, this project involved creating immersive, interactive touchscreen experiences across two primary zones. The goal was to translate complex agricultural data and national history into engaging digital narratives for exhibition visitors.</p>
-
-     <h1><strong>Zone 1: Legacy & Vision</strong></h1>
-     
-
-    <p>Focused on storytelling through high-definition media. This interface featured a curated video trilogy, including &quot;Zayed: Story of the Land &amp; Sustainability.&quot; The experience was designed to provide an informative and reflective pause, bridging the gap between Sheikh Zayed’s environmental legacy and the nation's future sustainable farming strategies.</p>
-
-    <h1><strong>Zone 2: Innovation & Biodiversity</strong></h1>
-    <p>A data-driven interactive module highlighting the UAE’s push for food security. Key features included:</p>
+    
+   details: `<p>Developed a comprehensive digital ecosystem for Royal Technology Solutions (RTS), a UAE-based leader in IT innovation. This project involved the creation of a high-performance public website and a robust internal admin dashboard, designed to showcase a decade-long legacy of creative and forward-thinking technology services.</p>
+    <br />
+    <h1><strong>Core Features & Localization</strong></h1>
+    <p>The platform was engineered to serve a diverse regional audience while maintaining high standards of data integrity and ease of management:</p>
     <ul>
-      <li><strong>1, Methodology Comparison:</strong> Interactive deep-dives into traditional vs. modern date manufacturing.</li>
-      <li><strong>2, Botanical Database:</strong> A searchable encyclopedia of local plant species, categorized by scientific and family names.</li>
-      <li><strong>3, Modern Ag-Tech:</strong> Educational modules on resource-efficient solutions like hydroponics and vertical farming.</li>
-    </ul>`,
+    <br />
+      <li><strong>Bilingual Support:</strong> Full Arabic and English versions, ensuring a seamless, culturally relevant user experience for the UAE market.</li>
+      <br />
+      <li><strong>Custom Admin Panel:</strong> A centralized dashboard allowing RTS staff to manage site content, portfolio updates, and service listings in real-time.</li>
+      <br />
+      <li><strong>Security First:</strong> During the development phase, the website underwent rigorous WPA (Web Application) cybersecurity testing to identify and mitigate vulnerabilities before launch.</li>
+    </ul>
+<br />
+    <h1><strong>Strategic Objectives</strong></h1>
+    <p>The digital presence was built to align with RTS’s mission of driving business outcomes through advanced IT systems. Key focus areas included:</p>
+    <br />
+    <ul>
+      <li><strong>Service Showcasing:</strong> Interactive modules highlighting a diverse range of IT solutions designed for sustainability and effectiveness.</li>
+      <br />
+      <li><strong>Innovation Tracking:</strong> A dedicated space for monitoring and analyzing emerging technology trends, keeping clients ahead in their respective industries.</li>
+      <br />
+      <li><strong>Outcome-Driven Design:</strong> A UI/UX strategy focused on customer needs, reflecting the company’s high success rates and positive impact on partner profitability.</li>
+    </ul>`
   },
   {
     slug: "qiddiya",

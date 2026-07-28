@@ -46,10 +46,10 @@ export default function ContactSection() {
                     Call Me
                   </h4>
                   <a
-                    href="tel:+971582978583"
+                    href="tel:+918304094652"
                     className="text-lg font-bold text-muted-foreground hover:text-primary transition-colors"
                   >
-                    +971 58 297 8583
+                    +91 8304094652
                   </a>
                 </div>
               </div>
