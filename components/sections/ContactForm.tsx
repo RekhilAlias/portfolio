@@ -220,7 +220,7 @@ export default function ContactForm() {
           ref={successMessageRef}
           className="hidden absolute top-0 left-0 w-full h-full flex-col justify-center items-center text-center p-8 bg-white/90 backdrop-blur-md z-10"
         >
-          <div className="w-20 h-20 bg-primary rounded-full flex justify-center items-center text-white mb-6 animate-bounce">
+          <div className="w-20 h-20 bg-primary rounded-full flex justify-center items-center text-primary-foreground mb-6 animate-bounce">
             <svg
               viewBox="0 0 24 24"
               width="40"

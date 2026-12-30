@@ -189,7 +189,7 @@ export default function Projects() {
 
           <button
             onClick={nextPage}
-            className="group relative px-8 py-4 bg-primary text-white font-black text-xl rounded-2xl shadow-[8px_8px_0px_0px_hsl(var(--shadow-color))] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all flex items-center gap-3 active:scale-95"
+            className="group relative px-8 py-4 bg-primary text-primary-foreground font-black text-xl rounded-2xl shadow-[8px_8px_0px_0px_hsl(var(--shadow-color))] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all flex items-center gap-3 active:scale-95"
             style={
               {
                 "--shadow-color": "var(--primary-foreground)",
